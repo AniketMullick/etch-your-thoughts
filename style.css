@@ -1,0 +1,106 @@
+@import url(https://fonts.googleapis.com/css?family=Montserrat|Roboto|Lora);
+#container{
+    display: grid;
+    width: 850px;
+    height: 850px;
+}
+label{
+    font-size: large;
+    margin-right: 7px;
+}
+#help{
+    display: flex;
+    justify-content: center;
+    margin: 40px;
+}
+#inner-help{
+    box-sizing: border-box;
+    padding: 15px;
+    border: 1px solid black;
+    border-radius: 7px;/*rounded corners*/
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);/*modern feel*/
+    color: #334155;
+    font-size: large;
+    background: linear-gradient(to bottom,#FFC0CB,#ACE1AF);
+
+}
+.cells{
+    box-sizing: border-box;
+    border: 1px solid black;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    background-color: white;
+}
+.super{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.input{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+body{
+    background-color: #B0E0E6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+#Number{
+    margin-right: 7px;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 50px;
+}
+button{
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+    font-size: medium;
+}
+.clrip{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+h1{
+    font-size: 40px;
+    font-family: 'Montserrat',sans-serif;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 15px;
+    box-sizing: border-box;
+    display: inline-block;
+    padding: 30px;
+    background: linear-gradient(to right,#30507D,purple);
+}
+#header{
+    margin: 25px;
+    display: flex;
+    justify-content: center;
+}
+html,body{
+    height: 100%;
+    margin: 0;
+}
+#main{
+    flex:1;
+}
+#footer{
+  width: 100%;
+  margin-top: 40px;
+  left: 0;
+  bottom: 0;
+  background: #f4f7fa;
+  color: #4D5C6D;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  text-align: center;
+    font-size: 1rem;
+  box-shadow: 0 -2px 12px rgba(64,98,129,0.04);  /* Soft top shadow for separation */
+  border-top: 1px solid #e0e6ed;
+}
