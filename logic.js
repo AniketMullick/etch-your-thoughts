@@ -1,7 +1,6 @@
-let draw_flag=true,count;
-window.onload=function()//displays what should be displayed after loading the webpage for the 1st time & after reloading
+let draw_flag=true;
+window.onload=function()//displays what should be displayed upon loading (and reloading) the webpage
 {
-    count=0;
     container.style.gridTemplateColumns='repeat(16, 1fr)';
     container.style.gridTemplateRows='repeat(16, 1fr)';
     for(let i=1;i<=256;i++)
@@ -22,13 +21,9 @@ window.onload=function()//displays what should be displayed after loading the we
                 {
                     let color=document.getElementById("Color").value;
                     cell.style.backgroundColor=color;
-                    count++;
                 }
                 else
-                {
                     cell.style.backgroundColor='white';
-                    count--;
-                }
         });
     });
 }
@@ -73,13 +68,9 @@ function submit()
         {
             let color=document.getElementById("Color").value;
             cell.style.backgroundColor=color;
-            count++;
         }
         else
-        {
             cell.style.backgroundColor='white';
-            count--;
-        }
     },8);
     cells.forEach(cell=>{
         cell.addEventListener('mouseover',()=>{
@@ -103,6 +94,8 @@ function brush()
 }
 function clearGrid()
 {
+    let cells=document.querySelectorAll('.cells');
+    let count=Array.from(cells).filter(cell=>cell.style.backgroundColor!=='white'&&cell.style.backgroundColor!=='').length;
     if(count>0)
     {
         if(confirm("Are you SURE you want to clear the grid?"))
@@ -111,7 +104,6 @@ function clearGrid()
             cells.forEach(cell=>{
                 cell.style.backgroundColor='white';
             });
-            count=0;
         }
     }
     else
